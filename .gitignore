@@ -1,0 +1,54 @@
+﻿# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+backend/private_evidence/
+
+# Local environment files; retain checked-in templates only
+.env
+.env.*
+!.env.example
+backend/chroma_data_demo/
+backend/chroma_data_judging/
+backend/private_evidence_judging/
+
+# Local database backups
+backups/
+
+# Local vector databases and database files
+backend/chroma_data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Database backup files
+*.dump
+*.bak
+
+# Temporary development backups
+*.before_*
+
+# Windows reserved temporary files
+nul
+
+# Local AI development files
+.kilo/
+
+# Temporary AI intake session data
+i1.json
+**/i1.json
+
+# Personal WhatsApp recordings
+WhatsApp Video *.mp4
+**/WhatsApp Video *.mp4

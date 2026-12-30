@@ -1,0 +1,22 @@
+{
+  "dataset_id": "hackfusion4-organizer-pack",
+  "version": "1",
+  "approval_status": "APPROVED_FOR_ISOLATED_DEMO_CASE_MEMORY",
+  "classification": "SYNTHETIC_DEMO",
+  "allow_judging_mode": false,
+  "files": {
+    "grievance_category_master.csv": {
+      "sha256": "AC74D7CF079CBA9F1D4D668151BE216285B42EAC82A6E021C1FD0C6404E74C94",
+      "row_count": 30
+    },
+    "department_directory.csv": {
+      "sha256": "B4D2BE047F36AD622DB6FDEDD98284B4C3B20996321DF671A4A9E21B162938B1",
+      "row_count": 20
+    },
+    "mock_grievance_history.csv": {
+      "sha256": "75C0DC27811EA86DB86975F81E061A1940B7DBB8A1EEADF1C02E0B1754D3418E",
+      "row_count": 800
+    }
+  },
+  "approval_note": "Approved for explicit opt-in, in-memory demo Case Memory only. This does not authorize JUDGING_MODE, PostgreSQL, or ChromaDB imports."
+}
